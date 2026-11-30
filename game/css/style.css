@@ -1,0 +1,31 @@
+/* Ember Tide — page chrome only; the game draws itself on the canvas. */
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #101a17;
+  height: 100%;
+  overflow: hidden;
+}
+
+#stage {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#game {
+  width: min(100vw, calc(100vh * 1.6));
+  height: min(100vh, calc(100vw / 1.6));
+  display: block;
+  background: #1d5f7a;
+  cursor: crosshair;
+  image-rendering: auto;
+}
+
+#fallback {
+  display: none;
+  color: #f2ead8;
+  font: 16px sans-serif;
+  text-align: center;
+}
